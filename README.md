@@ -5,7 +5,9 @@ Dashboard Preview
 
 <img width="1920" height="1080" alt="Screenshot 2025-08-29 124617" src="https://github.com/user-attachments/assets/bca01314-1442-4c84-bc81-38128e4d3bf2" />
 
+
 <img width="1920" height="1080" alt="Screenshot 2025-08-29 124629" src="https://github.com/user-attachments/assets/bc45318a-d352-47e8-8ae0-d6a0aa55cf2e" />
+
 
 <img width="1920" height="1080" alt="Screenshot 2025-08-29 124640" src="https://github.com/user-attachments/assets/4d8dc931-1979-4dc3-bd3b-48e11e650f84" />
 
